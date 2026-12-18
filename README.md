@@ -39,7 +39,8 @@ The project is targeted for the **Intel/Altera Cyclone IV E FPGA (EP4CE6E22C8N)*
 | `sc16is752.v` | Main SC16IS752-style controller |
 | `sc16is752_channel.v` | UART channel logic |
 | `sc16is752_spi_slave.v` | SPI slave interface |
-| `spi_master.v` | SPI master logic |
+| `sc16is752_spi_slave.v` | Baud rate generator |
+| `uart_baud_gen.v` | SPI master logic |
 | `uart_tx.v` | UART transmitter |
 | `uart_rx.v` | UART receiver |
 | `sync_fifo.v` | Synchronous FIFO |
@@ -73,6 +74,7 @@ SC16IS752-UART-SPI-Interface/
 │   ├── sc16is752.v
 │   ├── sc16is752_channel.v
 │   ├── sc16is752_spi_slave.v
+│   ├── uart_baud_gen.v
 │   ├── spi_master.v
 │   ├── uart_tx.v
 │   ├── uart_rx.v
